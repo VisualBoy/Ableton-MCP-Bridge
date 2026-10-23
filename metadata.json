@@ -1,0 +1,5 @@
+{
+  "name": "Ableton MCP Bridge",
+  "description": "A high-fidelity MCP server and Python bridge for controlling Ableton Live via the Live Object Model (LOM).",
+  "requestFramePermissions": []
+}
